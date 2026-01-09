@@ -1,2 +1,9 @@
-# student-performance-prediction
-will predict student performance on the basis of their marks study hours etc
+project title: 
+prediction of student academic performance using machine learning
+
+objective:
+tp predict performance using Linear Regression
+
+tools used:
+Python,Pandas,Numpy,Scikit-Learn,Matplotlib
+
